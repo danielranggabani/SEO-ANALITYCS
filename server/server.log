@@ -1,0 +1,4 @@
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+Server is running on port 3000
+Starting job 393f8bcb-d56e-4903-97b4-5dc2e6b7f4f4 for domain test.com
+Job 393f8bcb-d56e-4903-97b4-5dc2e6b7f4f4 completed
